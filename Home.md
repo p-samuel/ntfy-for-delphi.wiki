@@ -1,6 +1,6 @@
 # Welcome to the ntfy-for-delphi wiki!
 
-Simple example showing how to deploy your own server on railway:
+Simple example showing how to deploy your own server on railway. Click on the link bellow:
 
 > https://youtu.be/L49wM84ivzE
 
