@@ -20,7 +20,7 @@ After this your are done!
 
 Yes, press Ctrl + Alt + P + B to ensure everything will be working correctly
 
-### ⚠️ Limitations
+### 🛑 Limitations
 
 Indy is great, but currently only supports Windows for this library. 
 
