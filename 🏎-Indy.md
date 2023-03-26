@@ -4,7 +4,7 @@ Indy is the open sourced internet sockets library bundled with Delphi. You can b
 
 ### 1️⃣ Directives
 
-The first step you'll have to do is going at this location on your Delphi IDE.
+The first step is going at this location on your Delphi IDE.
 
 `Project > Options > Building > Delphi Compiler > Conditional Defines`
 
