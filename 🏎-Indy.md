@@ -2,7 +2,7 @@
 
 Indy is the open sourced internet sockets library bundled with Delphi. You can basically select either Indy or NetHTTP to handle the internet communication requests when publishing or subscribing. If you choose Indy, you'll be prompt to have the OpenSSL binaries in the same location where your executable is running. These binaries can be found at Indy's public repository or inside the samples folder of this project.
 
-### 1️⃣ Project's compiler directive
+### 1️⃣ Directives
 
 The first step you'll have to do is going at this location on your Delphi IDE.
 
