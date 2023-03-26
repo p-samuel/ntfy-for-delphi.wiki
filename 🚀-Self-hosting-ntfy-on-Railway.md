@@ -1,0 +1,1 @@
+# 🚀 Self-hosting ntfy on Railway
