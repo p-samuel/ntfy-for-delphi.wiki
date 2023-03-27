@@ -9,7 +9,7 @@ Indy is the open sourced internet sockets library bundled with Delphi. You can b
 
 - Then add the `NTFY_HTTP_INDY` compiler directive there.
 - Paste the openssl libs (the dlls) where your binary is.
-- Ctrl + Alt + P + B to ensure everything all libs will be recompiled 
+- Ctrl + Alt + P + B to ensure all libs will be recompiled 
 
 ### 👣 Compatibility
 
