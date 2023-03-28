@@ -1,6 +1,6 @@
 ### 📺 Video
 
-On January 16, 2023, I made a short presentation on the 28th anniversary of Delphi. I'm sharing here for purposes of documentation. The video was sponsored by Embarcadero has shared on YouTube.
+On January 16, 2023, I made a short presentation on the 28th anniversary of Delphi. I'm sharing here for purposes of documentation. The video was sponsored by Embarcadero has been shared on YouTube.
 
 > https://www.youtube.com/watch?v=feu0skpI9QI
 
