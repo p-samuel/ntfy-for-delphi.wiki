@@ -4,7 +4,7 @@ Indy is the open sourced internet sockets library bundled with Delphi. You can b
 
 ### ⚒ Hands on
 
-- First got to the Compiler Options in the IDE.
+- First go to the Compiler Options in the IDE.
 > `Project > Options > Building > Delphi Compiler > Conditional Defines`
 
 - Then add the `NTFY_HTTP_INDY` compiler directive there.
