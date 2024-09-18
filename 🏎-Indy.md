@@ -13,7 +13,7 @@ Indy is the open sourced internet sockets library bundled with Delphi. You can b
 
 ### 👣 Compatibility
 
-Indy is great, but currently only supports Windows for this library. 
+Indy is great, but currently only supports Windows in this library. 
 
 |    Operational System   |  Support |
 |-------------------------|:--------:|
